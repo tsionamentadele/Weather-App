@@ -1,0 +1,9 @@
+body{
+    background-color: aquamarine;
+    font-family: sans-serif;
+}
+button{
+    border: none;
+    border-radius: 5px;
+    padding: 6px 8px;
+}

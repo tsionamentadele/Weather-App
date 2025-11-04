@@ -10,6 +10,9 @@ async function getWeather(city) {
 
   console.log("Fetching weather data...");
 
+  cityNameEl.textContent = "";
+  temperatureEl.textContent = "";
+  descriptionEl.textContent = "";
   try {
     const response = await fetch(url);
     const data = await response.json();
@@ -40,3 +43,11 @@ getWeatherBtn.addEventListener("click", function () {
     cityNameEl.textContent = "Please enter a city name.";
   }
 });
+cityInput.addEventListener('keydown', (event) => {
+    if (event.key === 'Enter') {
+              
+        const inputValue = cityInput.value.trim();
+        getWeather(inputValue)
+    }
+});
+

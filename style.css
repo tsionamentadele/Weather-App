@@ -1,9 +1,92 @@
-body{
-    background-color: aquamarine;
-    font-family: sans-serif;
+/* Reset and base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
 }
-button{
-    border: none;
-    border-radius: 5px;
-    padding: 6px 8px;
+
+body {
+  background: linear-gradient(135deg, #74b9ff, #a29bfe);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Container */
+.weather-container {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 2rem 3rem;
+  width: 320px;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  color: #fff;
+}
+
+/* Title */
+.weather-container h1 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+/* Input + button layout */
+#city-input {
+  width: 100%;
+  padding: 0.7rem 1rem;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+  font-size: 1rem;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+/* Button */
+#get-weather {
+  background-color: #0984e3;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.7rem 1.2rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+#get-weather:hover {
+  background-color: #74b9ff;
+}
+
+/* Info text */
+#city-name {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-top: 1.5rem;
+}
+
+#temperature {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin: 0.5rem 0;
+}
+
+#description {
+  font-size: 1.1rem;
+  text-transform: capitalize;
+  color: #dfe6e9;
+}
+
+/* Loading message */
+#loading {
+  font-style: italic;
+  margin-top: 1rem;
+}
+
+.hidden {
+  display: none;
 }
